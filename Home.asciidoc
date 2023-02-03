@@ -4,4 +4,7 @@ test
 == Foobar
 
 ifdef::env-github[this is github]
+ifdef::env-github-wiki[this is github-wiki]
+ifdef::env-githubwiki[this is githubwiki]
+ifdef::env-wiki[this is wiki]
 
