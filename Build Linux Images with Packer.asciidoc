@@ -1,3 +1,4 @@
+= Build Linux Images with Packer
 :author: Urs Roesch
 :email: roesch@puzzle.ch
 :icons: font
@@ -17,7 +18,6 @@ ifdef::env-github[]
 :leveloffset: +1
 endif::[]
 
-= Build Linux Images with Packer
 
 [[project_goals]]
 == Project Goals
