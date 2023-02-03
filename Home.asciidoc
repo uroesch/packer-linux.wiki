@@ -7,4 +7,6 @@ ifdef::env-github[this is github]
 ifdef::env-github-wiki[this is github-wiki]
 ifdef::env-githubwiki[this is githubwiki]
 ifdef::env-wiki[this is wiki]
+ifdef::env-ghwiki[this is ghwiki]
+ifdef::env-gh-wiki[this is ghwiki]
 
