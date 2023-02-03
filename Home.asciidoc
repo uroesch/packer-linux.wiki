@@ -3,5 +3,5 @@ test
 = Foobar
 == Foobar
 
-ifdef:env-github[this is github]
+ifdef::env-github[this is github]
 
